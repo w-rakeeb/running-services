@@ -1,0 +1,8 @@
+/work/
+/release/
+/.taste-skill/
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.p12
